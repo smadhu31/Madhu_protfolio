@@ -49,4 +49,5 @@ Feel free to connect with me through GitHub and LinkedIn.
 
 ---
 
-⭐ Thank you for visiting my
+⭐ Thank you for visiting..
+
